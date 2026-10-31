@@ -6,7 +6,12 @@ For each talk, I try to include the slides (when I haven't lost them) and a repl
 All the slides are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
 
 ## 2026
-
+### On a recruté Alyx, un assistant IA basé sur Hermes (We recruted Alyx, an AI assistant based on Hermes)
+ 
+🏢 Village By Ca Paris
+ 
+🎟️ [Event](https://www.linkedin.com/feed/update/urn:li:activity:7516551746249404417/) 📊 [Slides](https://docs.google.com/presentation/d/1SL2oDehEk7uYiOwiPeolZ3yeg8mTizmJ/edit)
+ 
 ### Une code review sans humain ? (A code review without human?)
 
 🏢 Webinaire NextLevel
