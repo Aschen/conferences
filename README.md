@@ -11,7 +11,7 @@ All the slides are licensed under a Creative Commons Attribution-ShareAlike 4.0 
 
 🏢 FOST 2026 Build It Summit
  
-🎟️ [Event](https://builditsummit.com/agenda/176-beyond-vibe-coding-how-non-developers-build-business-apps-th) 📊 [Slides](https://docs.google.com/presentation/d/1Dqf98rMuWWUGl_Tq8jnXOp8mOK8Cg-gMDFZCgO0ayLQ/edit)
+🎟️ [Event](https://web.archive.org/web/20261207120242/https://builditsummit.com/agenda/176-beyond-vibe-coding-how-non-developers-build-business-apps-th/) 📊 [Slides](https://docs.google.com/presentation/d/1Dqf98rMuWWUGl_Tq8jnXOp8mOK8Cg-gMDFZCgO0ayLQ/edit)
 
 ### On a recruté Alyx, un assistant IA basé sur Hermes (We recruted Alyx, an AI assistant based on Hermes)
  
