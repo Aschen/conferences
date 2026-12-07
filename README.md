@@ -6,6 +6,13 @@ For each talk, I try to include the slides (when I haven't lost them) and a repl
 All the slides are licensed under a Creative Commons Attribution-ShareAlike 4.0 International License.
 
 ## 2026
+
+### Beyond vibe coding: how non-developers build business apps that last
+
+🏢 FOST 2026 Build It Summit
+ 
+🎟️ [Event](https://builditsummit.com/agenda/176-beyond-vibe-coding-how-non-developers-build-business-apps-th) 📊 [Slides](https://docs.google.com/presentation/d/1Dqf98rMuWWUGl_Tq8jnXOp8mOK8Cg-gMDFZCgO0ayLQ/edit)
+
 ### On a recruté Alyx, un assistant IA basé sur Hermes (We recruted Alyx, an AI assistant based on Hermes)
  
 🏢 Village By Ca Paris
